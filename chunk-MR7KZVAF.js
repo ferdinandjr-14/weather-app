@@ -1,0 +1,1 @@
+import{i as m}from"./chunk-2R33FDRN.js";import{Qa as n,V as r}from"./chunk-DMCMNL6A.js";var p=class t{tempService=r(m);transform(e){return this.tempService.temp().name==="C\xBA"?`${((e-32)*.5555555555555556).toFixed(1)} C\xBA`:`${e.toFixed(1)} F\xBA`}static \u0275fac=function(i){return new(i||t)};static \u0275pipe=n({name:"temperature",type:t,pure:!1})};export{p as a};
